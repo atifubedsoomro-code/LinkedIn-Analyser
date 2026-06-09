@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - LinkedIn Resume Analyser Suggestor</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            padding: 40px 20px;
+            font-family: 'Segoe UI', Helvetica, Arial, sans-serif;
+            color: #2c3e50;
+            line-height: 1.6;
+            background-color: #f8f9fa;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+        }
+        .header-banner {
+            margin: -40px -40px 30px -40px;
+            padding: 40px;
+            background-color: #1d3557;
+            color: #ffffff;
+            border-top-left-radius: 8px;
+            border-top-right-radius: 8px;
+        }
+        .header-banner h1 {
+            margin: 0 0 8px 0;
+            font-size: 24pt;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+        .header-banner .subtitle {
+            font-size: 11pt;
+            color: #a8dadc;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            font-weight: 600;
+        }
+        .meta-box {
+            background-color: #f4f7f6;
+            border-left: 4px solid #457b9d;
+            padding: 12px 15px;
+            margin-bottom: 25px;
+            font-size: 10pt;
+            color: #555555;
+        }
+        .meta-box p {
+            margin: 0;
+        }
+        h2 {
+            font-size: 15pt;
+            color: #1d3557;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            padding-bottom: 6px;
+            border-bottom: 1px solid #e1e8ed;
+        }
+        p {
+            margin: 0 0 15px 0;
+        }
+        ul {
+            margin: 0 0 20px 0;
+            padding-left: 20px;
+        }
+        li {
+            margin-bottom: 8px;
+        }
+        li strong {
+            color: #1d3557;
+        }
+        .highlight-box {
+            background-color: #f1faee;
+            border: 1px solid #a8dadc;
+            border-radius: 6px;
+            padding: 18px;
+            margin: 25px 0;
+        }
+        .highlight-box p {
+            margin: 0;
+            color: #1d3557;
+            font-weight: 500;
+        }
+        .permission-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+        }
+        .permission-table th, .permission-table td {
+            border: 1px solid #e1e8ed;
+            padding: 12px 14px;
+            text-align: left;
+            vertical-align: top;
+        }
+        .permission-table th {
+            background-color: #f4f7f6;
+            color: #1d3557;
+            font-weight: 600;
+        }
+        .permission-table td code {
+            background-color: #f8f9fa;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: Consolas, Monaco, monospace;
+            font-size: 9.5pt;
+            color: #e63946;
+        }
+        .footer-note {
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid #e1e8ed;
+            font-size: 9.5pt;
+            color: #7f8c8d;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <div class="header-banner">
+        <h1>Privacy Policy</h1>
+        <div class="subtitle">LinkedIn Resume Analyser Suggestor</div>
+    </div>
+
+    <div class="meta-box">
+        <p><strong>Effective Date:</strong> June 10, 2026 | <strong>Last Updated:</strong> June 10, 2026</p>
+    </div>
+
+    <p>At <strong>LinkedIn Resume Analyser Suggestor</strong>, we commit to protecting your privacy. This Privacy Policy explains how our Google Chrome extension handles, stores, and protects your information.</p>
+    
+    <div class="highlight-box">
+        <p>Our core philosophy is simple: Your data belongs to you. This extension operates entirely locally within your web browser.</p>
+    </div>
+
+    <h2>1. Information We Collect and Process</h2>
+    <p>We only access data that is strictly necessary to provide the extension's core functionality—analyzing LinkedIn profiles and resumes to generate insightful career feedback, scores, and improvement metrics.</p>
+    <ul>
+        <li><strong>LinkedIn Profile Content:</strong> When you actively click the extension icon on a LinkedIn profile page, the extension reads the visible text layout of that profile to generate scores and contextual suggestions.</li>
+        <li><strong>User-Generated Content (Resume Text):</strong> If you choose to paste or upload resume text directly into the extension popup interface, that text is temporarily analyzed to provide concrete improvement suggestions.</li>
+    </ul>
+
+    <h2>2. Local Processing and Data Handling</h2>
+    <ul>
+        <li><strong>No Server Transmissions:</strong> All analysis logic, scripts, and processing mechanics are packaged completely inside the extension. Your LinkedIn profile data and resume text <strong>never leave your computer</strong> and are never transmitted to any external servers, third-party APIs, or cloud platforms.</li>
+        <li><strong>Local Browser Storage:</strong> The extension utilizes Chrome’s local <code>storage</code> API solely to save your most recent analysis results. This enables the popup interface to safely restore your data when closed and reopened. You can permanently wipe this data at any point by clearing your browser cache or uninstalling the extension.</li>
+    </ul>
+
+    <h2>3. Chrome Extension Permissions & Justifications</h2>
+    <p>To deliver its features successfully, the extension requests the following browser permissions. They are utilized strictly for the engineering needs detailed below:</p>
+
+    <table class="permission-table">
+        <thead>
+            <tr>
+                <th style="width: 30%;">Permission / Host</th>
+                <th style="width: 70%;">Strict Purpose & Justification</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td><code>activeTab</code></td>
+                <td>Required to analyze the active LinkedIn profile view, but only triggers explicitly after you click the extension icon.</td>
+            </tr>
+            <tr>
+                <td><code>storage</code></td>
+                <td>Required to securely save your most recent local analysis report on your machine so the state is retained when reopening the popup.</td>
+            </tr>
+            <tr>
+                <td><code>scripting</code></td>
+                <td>Required to inject the packaged profile extractor safely into the active LinkedIn tab without depending on external script hosts.</td>
+            </tr>
+            <tr>
+                <td><code>https://www.linkedin.com/in/*</code></td>
+                <td>Host permission required to run the parser logic locally against valid visible text nodes on standard LinkedIn profile structures.</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>4. Data Use and Data Transfer Certifications</h2>
+    <p>In absolute compliance with the Google Chrome Web Store Developer Terms and Data Usage Policies, we explicitly certify that:</p>
+    <ul>
+        <li><strong>No Sale or Transfer:</strong> We do not sell, trade, lease, or transfer your data to third parties, advertising networks, data brokers, or marketing campaigns.</li>
+        <li><strong>Single Purpose Focus:</strong> Your data is accessed solely for the singular purpose of local profile analysis. It is completely isolated from any other browser behavior.</li>
+        <li><strong>No Credit or Lending Vulnerabilities:</strong> We never utilize or handle user information for creditworthiness assessments or lending metrics.</li>
+        <li><strong>No Remote Code Execution:</strong> The application does not fetch or execute dynamic remote scripts. All operations run using strict, local, pre-bundled logic.</li>
+    </ul>
+
+    <h2>5. Policy Revisions</h2>
+    <p>We may update this Privacy Policy periodically to adapt to modifications in the core extension framework or changes in global compliance standards. Any revisions will be instantly reflected via an updated version modification date directly at the top of this policy file.</p>
+
+    <h2>6. Developer Contact Support</h2>
+    <p>For explicit questions regarding this privacy document, local browser data handling, or technical operations, please connect with us directly via our support email channel at <code>your-email@example.com</code>.</p>
+
+    <div class="footer-note">
+        <p>LinkedIn Resume Analyser Suggestor &copy; 2026. All Rights Reserved.</p>
+    </div>
+</div>
+
+</body>
+</html>
